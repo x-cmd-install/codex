@@ -14,15 +14,15 @@ x install codex
 
 ## Code insight
 
-Total: **2,572,520** lines of code across **7898** files in the top 5 languages.
+Total: **2,580,846** lines of code across **7929** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,302,689 | 24,297 | 152,800 | 6322 |
-| Json | 184,671 | 0 | 0 | 378 |
-| Python | 51,354 | 400 | 7,533 | 169 |
-| Toml | 7,049 | 306 | 863 | 195 |
-| TypeScript | 6,243 | 4,471 | 2,071 | 834 |
+| Rust | 2,310,897 | 24,514 | 153,318 | 6353 |
+| Json | 184,766 | 0 | 0 | 378 |
+| Python | 51,372 | 400 | 7,533 | 169 |
+| Toml | 7,052 | 306 | 863 | 195 |
+| TypeScript | 6,245 | 4,477 | 2,071 | 834 |
 
 ## OpenSSF Scorecard
 
@@ -41,28 +41,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `rust-v0.176.0-alpha.1` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Latest**: `rust-v0.176.0-alpha.16` (2026-12-04)
+- **Last commit**: 2026-12-05
 - **Assets in release**: 194
 
 ## Popularity
 
-- **Stars**: 137,267 · **Forks**: 21,738 · **Open issues**: 43,672 · **Contributors**: 769
+- **Stars**: 137,367 · **Forks**: 21,761 · **Open issues**: 43,814 · **Contributors**: 776
 
 ## Totals (cumulative)
 
-- **Releases**: 1365 · **Merged PRs**: 14778 · **Open PRs**: 158 · **Closed issues**: 14386 · **Open issues**: 29286 · **Commits**: 14650
+- **Releases**: 1380 · **Merged PRs**: 14854 · **Open PRs**: 158 · **Closed issues**: 14401 · **Open issues**: 29413 · **Commits**: 14726
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 100 | 1516 | 0 | 403 | 3997 | 1449 |
-| last60d | 2026-10-05 | 100 | 2785 | 0 | 1097 | 10152 | 2595 |
-| 90d | 2026-09-05 | 100 | 4336 | 0 | 2288 | 15317 | 4087 |
-| last180d | 2026-06-07 | 100 | 7414 | 80 | 4760 | 24641 | 7171 |
-| 360d | 2025-12-09 | 100 | 12398 | 157 | 11001 | 29160 | 12476 |
-| last720d | 2024-12-14 | 100 | 14772 | 158 | 14386 | 29286 | 14650 |
+| 30d | 2026-11-05 | 100 | 1540 | 0 | 390 | 3970 | 1525 |
+| last60d | 2026-10-06 | 100 | 2784 | 0 | 1082 | 10082 | 2671 |
+| 90d | 2026-09-06 | 100 | 4396 | 0 | 2280 | 15307 | 4163 |
+| last180d | 2026-06-08 | 100 | 7452 | 80 | 4748 | 24696 | 7247 |
+| 360d | 2025-12-10 | 100 | 12450 | 157 | 10998 | 29283 | 12552 |
+| last720d | 2024-12-15 | 100 | 14848 | 158 | 14401 | 29413 | 14726 |
 
 ## Release assets
 
@@ -272,4 +272,4 @@ Install metadata for codex lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:11:18Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:56:02Z._
