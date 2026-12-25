@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2693,
       "digest": "sha256:a7b39955cafee25ec2513330077e442b69b0efe97032b22c204692ba87919459",
-      "download_count": 82,
+      "download_count": 177,
       "created_at": "2026-12-23T01:49:02Z",
       "updated_at": "2026-12-23T01:49:02Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/argument-comment-lint"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3350870,
       "digest": "sha256:b63829ad47af9ebb5ca47a5bb5896230170ce1d148a0ca6bbcceb27f1cd55bd4",
-      "download_count": 94,
+      "download_count": 171,
       "created_at": "2026-12-23T01:45:00Z",
       "updated_at": "2026-12-23T01:45:01Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/argument-comment-lint-aarch64-apple-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3748087,
       "digest": "sha256:423bb63047da6b9b48f61d30cc1499b0eaa48dd58934563d0cfa9432ab1d771f",
-      "download_count": 67,
+      "download_count": 128,
       "created_at": "2026-12-23T01:45:01Z",
       "updated_at": "2026-12-23T01:45:02Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/argument-comment-lint-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3273845,
       "digest": "sha256:2ee1624ffa0539cdb5614392b591bab45e0c6a83698508b7c1957870870b9d12",
-      "download_count": 221,
+      "download_count": 344,
       "created_at": "2026-12-23T01:45:01Z",
       "updated_at": "2026-12-23T01:45:02Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/argument-comment-lint-x86_64-pc-windows-msvc.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3817911,
       "digest": "sha256:f0ef861a4cf7f17fb70bdf042ec9c1ed3f86ca95cc0ad41d3eb2e726edee10a7",
-      "download_count": 77,
+      "download_count": 140,
       "created_at": "2026-12-23T01:45:01Z",
       "updated_at": "2026-12-23T01:45:02Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/argument-comment-lint-x86_64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1217,
       "digest": "sha256:f27ee02208a821594933c338457b88848b8a36534496e23f04b896dc203789c4",
-      "download_count": 71,
+      "download_count": 156,
       "created_at": "2026-12-23T01:48:50Z",
       "updated_at": "2026-12-23T01:48:50Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/bwrap"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:3e9df826246950c07f66111a08f09896d26fe0eddb5dc987f575abde11f83192",
-      "download_count": 41,
+      "download_count": 91,
       "created_at": "2026-12-23T01:44:48Z",
       "updated_at": "2026-12-23T01:44:48Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/bwrap-aarch64-unknown-linux-musl.sigstore"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 248951,
       "digest": "sha256:0073979f7e22ab2bb449634f522b5391c0be719f88d0948cdc6c14c309f0230c",
-      "download_count": 126,
+      "download_count": 207,
       "created_at": "2026-12-23T01:44:49Z",
       "updated_at": "2026-12-23T01:44:49Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/bwrap-aarch64-unknown-linux-musl.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 225848,
       "digest": "sha256:0d1b2143575a45b4b48d67bbd0619bb4dccf2c20c3250d3f72d7b552f4ffd75d",
-      "download_count": 36,
+      "download_count": 78,
       "created_at": "2026-12-23T01:44:50Z",
       "updated_at": "2026-12-23T01:44:50Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/bwrap-aarch64-unknown-linux-musl.zst"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:1b40478ecb3b7171f66b88074f95c89762e53438cece8020f1c275b8d99e6c1f",
-      "download_count": 53,
+      "download_count": 105,
       "created_at": "2026-12-23T01:46:45Z",
       "updated_at": "2026-12-23T01:46:45Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/bwrap-x86_64-unknown-linux-musl.sigstore"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 251445,
       "digest": "sha256:505798bc98cc19272b7b6cac10d298d16ca21f642514cb6fbfbdfd0f18b9e5a8",
-      "download_count": 364,
+      "download_count": 642,
       "created_at": "2026-12-23T01:46:46Z",
       "updated_at": "2026-12-23T01:46:46Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/bwrap-x86_64-unknown-linux-musl.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 228871,
       "digest": "sha256:6f122933bd4cb7113d11aec2db1b8ba2977ff11b961b26fec65950057aafe28c",
-      "download_count": 28,
+      "download_count": 70,
       "created_at": "2026-12-23T01:46:46Z",
       "updated_at": "2026-12-23T01:46:47Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/bwrap-x86_64-unknown-linux-musl.zst"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 3701,
       "digest": "sha256:aa3c9385dc7181678f8c7a2f73a045a3d06137581ced06f5e664c46191d7cc03",
-      "download_count": 182,
+      "download_count": 317,
       "created_at": "2026-12-23T01:48:32Z",
       "updated_at": "2026-12-23T01:48:32Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 249290840,
       "digest": "sha256:9fd91062420683a5997ab0129490d937ac957629b94e2c7bd9976d413abbf6f8",
-      "download_count": 804,
+      "download_count": 1555,
       "created_at": "2026-12-23T01:43:50Z",
       "updated_at": "2026-12-23T01:43:59Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-apple-darwin.dmg"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 121714133,
       "digest": "sha256:831d567bcae971710c6f8ea876dc25c386d25b1f4c9149fad421e506ab5ade8a",
-      "download_count": 2522,
+      "download_count": 4187,
       "created_at": "2026-12-23T01:43:51Z",
       "updated_at": "2026-12-23T01:44:13Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-apple-darwin.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 87368222,
       "digest": "sha256:502c4b0d250e12265e8dd2b20992d7197d8466dbf491964c6e9234165ad07a4e",
-      "download_count": 105,
+      "download_count": 161,
       "created_at": "2026-12-23T01:43:52Z",
       "updated_at": "2026-12-23T01:43:56Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-apple-darwin.zst"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 348007728,
       "digest": "sha256:f2e2da1d579b6e5793345761d3344b82fabd907974ce3bc8e5764f2c80ea6e8b",
-      "download_count": 235,
+      "download_count": 386,
       "created_at": "2026-12-23T01:44:07Z",
       "updated_at": "2026-12-23T01:44:19Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-pc-windows-msvc.exe"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 128149962,
       "digest": "sha256:2e6360e50fdbd8f0aedf64a0e8a00f6ae3e5d4fd1dda513cdc3026aad43c36af",
-      "download_count": 42,
+      "download_count": 69,
       "created_at": "2026-12-23T01:44:08Z",
       "updated_at": "2026-12-23T01:44:13Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-pc-windows-msvc.exe.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 192626741,
       "digest": "sha256:23a44a66f239fbde84c226c1f7b60fd921117187b37c9081007f92a22f3051d7",
-      "download_count": 240,
+      "download_count": 377,
       "created_at": "2026-12-23T01:44:13Z",
       "updated_at": "2026-12-23T01:44:22Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-pc-windows-msvc.exe.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 96740586,
       "digest": "sha256:619006c0dcd12d54ea551e72a42d51f750f40a287142cd7395f4eca6c598ad6f",
-      "download_count": 30,
+      "download_count": 65,
       "created_at": "2026-12-23T01:44:14Z",
       "updated_at": "2026-12-23T01:44:18Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-pc-windows-msvc.exe.zst"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 8489,
       "digest": "sha256:c2602542aabf447a5e07a252ff327eabce44dace97a01346c2fa7ed3cfd717dd",
-      "download_count": 55,
+      "download_count": 119,
       "created_at": "2026-12-23T01:44:50Z",
       "updated_at": "2026-12-23T01:44:50Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-unknown-linux-musl.sigstore"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 128786008,
       "digest": "sha256:4ed8e88d543f90fb5d695303f739f3ec50a515cf1d8cf04f6c24e3d5c9b7409c",
-      "download_count": 1840,
+      "download_count": 3354,
       "created_at": "2026-12-23T01:44:51Z",
       "updated_at": "2026-12-23T01:44:56Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-unknown-linux-musl.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 93759288,
       "digest": "sha256:86a0ec0e3dbf19e3e8c202006d9d373f901bea4b4448725e0bdbb0f617fb9f76",
-      "download_count": 51,
+      "download_count": 102,
       "created_at": "2026-12-23T01:44:51Z",
       "updated_at": "2026-12-23T01:44:54Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-aarch64-unknown-linux-musl.zst"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 3909,
       "digest": "sha256:a918dd4ae3a67719eb0ab95f3f504d01d2673bcb52c4e84e34875b822f02abe1",
-      "download_count": 50,
+      "download_count": 132,
       "created_at": "2026-12-23T01:48:43Z",
       "updated_at": "2026-12-23T01:48:44Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 92134505,
       "digest": "sha256:a3e24bf28f46ec8f3db82a2a3aa64d1325da4134091a47f7b1c09fe12be28e5e",
-      "download_count": 77,
+      "download_count": 171,
       "created_at": "2026-12-23T01:43:43Z",
       "updated_at": "2026-12-23T01:43:51Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-aarch64-apple-darwin.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 64623848,
       "digest": "sha256:10bde9a3e9663cdafd6d02fbf4f169c6eea052c59e8686ee151cc1fa01e22362",
-      "download_count": 42,
+      "download_count": 81,
       "created_at": "2026-12-23T01:43:43Z",
       "updated_at": "2026-12-23T01:43:50Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-aarch64-apple-darwin.zst"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 264177968,
       "digest": "sha256:c8ebca18b32f83a8afb0ab0de73c2eee78387127c84059291bc8e134557f2a22",
-      "download_count": 49,
+      "download_count": 85,
       "created_at": "2026-12-23T01:44:18Z",
       "updated_at": "2026-12-23T01:44:27Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-aarch64-pc-windows-msvc.exe"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 96651037,
       "digest": "sha256:0e9406bd44ed43609ee84dc5e277dd5721125738bdec18323ba66ea690f1999a",
-      "download_count": 45,
+      "download_count": 88,
       "created_at": "2026-12-23T01:44:19Z",
       "updated_at": "2026-12-23T01:44:23Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-aarch64-pc-windows-msvc.exe.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 94104609,
       "digest": "sha256:9ae5f5aedeb0597129143367fe72b7ede4d2d453037edaea906de8fcf970a0a8",
-      "download_count": 50,
+      "download_count": 95,
       "created_at": "2026-12-23T01:44:22Z",
       "updated_at": "2026-12-23T01:44:27Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-aarch64-pc-windows-msvc.exe.zip"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 71886977,
       "digest": "sha256:36f7ab405d8a2ed7c8bb450d037f2c2a446110a3e937cec131cb9dc69ba46253",
-      "download_count": 25,
+      "download_count": 61,
       "created_at": "2026-12-23T01:44:22Z",
       "updated_at": "2026-12-23T01:44:25Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-aarch64-pc-windows-msvc.exe.zst"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:a07b3ef38c20f63acb878bb4acef5667edfea07d68033081c52ef16dceb4c299",
-      "download_count": 29,
+      "download_count": 67,
       "created_at": "2026-12-23T01:44:40Z",
       "updated_at": "2026-12-23T01:44:41Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-aarch64-unknown-linux-musl.sigstore"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 97511478,
       "digest": "sha256:4656fb9d58c4d1c575bca6562511eb20dbe752424a740b11a524fd2de6f90f38",
-      "download_count": 76,
+      "download_count": 155,
       "created_at": "2026-12-23T01:44:41Z",
       "updated_at": "2026-12-23T01:44:44Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-aarch64-unknown-linux-musl.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 69398248,
       "digest": "sha256:198e9fc925f0738b2e39e2886f11a672b5227b851d77d53d8dd900345350a0d3",
-      "download_count": 26,
+      "download_count": 63,
       "created_at": "2026-12-23T01:44:41Z",
       "updated_at": "2026-12-23T01:44:44Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-aarch64-unknown-linux-musl.zst"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 140043428,
       "digest": "sha256:7ccbc8fe7dee6e607b6c112327a1462c794f4a494eb3ce5f8d8a2b3764c43588",
-      "download_count": 58,
+      "download_count": 108,
       "created_at": "2026-12-23T01:43:43Z",
       "updated_at": "2026-12-23T01:43:50Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-aarch64-apple-darwin.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 99338837,
       "digest": "sha256:348ecb62741686378aadb4ba610b264d6c29a9bacf0eb02108249e6a74497ecd",
-      "download_count": 27,
+      "download_count": 60,
       "created_at": "2026-12-23T01:43:43Z",
       "updated_at": "2026-12-23T01:43:47Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-aarch64-apple-darwin.tar.zst"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 154270842,
       "digest": "sha256:7e1503dc5f50ec1d139ecb082b866bb35b2fe5a685d687ecda8e005782ce761e",
-      "download_count": 28,
+      "download_count": 43,
       "created_at": "2026-12-23T01:44:23Z",
       "updated_at": "2026-12-23T01:44:29Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-aarch64-pc-windows-msvc.tar.gz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 115100246,
       "digest": "sha256:f0e4eb2db02b5a5811e776e4799e0be6fdebfdc33e022011baad4e908ee61348",
-      "download_count": 27,
+      "download_count": 61,
       "created_at": "2026-12-23T01:44:26Z",
       "updated_at": "2026-12-23T01:44:32Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-aarch64-pc-windows-msvc.tar.zst"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 153053131,
       "digest": "sha256:0b32b8f991453c5fd558e357eead3db600e8933c17d62c206a40e3c7cdcfae88",
-      "download_count": 61,
+      "download_count": 102,
       "created_at": "2026-12-23T01:44:41Z",
       "updated_at": "2026-12-23T01:44:47Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-aarch64-unknown-linux-musl.tar.gz"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 110577033,
       "digest": "sha256:ca8cea9e56abb3297d13380dc700a6daad87dd99a6f360a11183f7005a2b4b13",
-      "download_count": 25,
+      "download_count": 58,
       "created_at": "2026-12-23T01:44:45Z",
       "updated_at": "2026-12-23T01:44:49Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-aarch64-unknown-linux-musl.tar.zst"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 151529498,
       "digest": "sha256:cc067ea3b7eb44755eb0f1bdfd7181189f2f9982aa189924bd3eca27cf958fff",
-      "download_count": 31,
+      "download_count": 64,
       "created_at": "2026-12-23T01:45:34Z",
       "updated_at": "2026-12-23T01:45:40Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-x86_64-apple-darwin.tar.gz"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 109156593,
       "digest": "sha256:26114c0d3daf4682a21d47cc366c20d919dd917295da9b9afd7a0ffd28864cae",
-      "download_count": 25,
+      "download_count": 63,
       "created_at": "2026-12-23T01:45:36Z",
       "updated_at": "2026-12-23T01:45:41Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-x86_64-apple-darwin.tar.zst"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 167176258,
       "digest": "sha256:08bea6b41148358cae01a29158ad0019dc5423080c972c6ec5a83a259276a9f4",
-      "download_count": 83,
+      "download_count": 146,
       "created_at": "2026-12-23T01:45:59Z",
       "updated_at": "2026-12-23T01:46:07Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-x86_64-pc-windows-msvc.tar.gz"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 124511597,
       "digest": "sha256:805ba31f9ec84296d9d7e697d06fef5dc842c4c3e68ca0a5a8e435e95585b20f",
-      "download_count": 26,
+      "download_count": 62,
       "created_at": "2026-12-23T01:46:00Z",
       "updated_at": "2026-12-23T01:46:08Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-x86_64-pc-windows-msvc.tar.zst"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 151380250,
       "digest": "sha256:16c2e25259ffa3d225efabef97df62222e121c37f0c14e25e08d98d0c1ef6351",
-      "download_count": 208,
+      "download_count": 704,
       "created_at": "2026-12-23T01:46:35Z",
       "updated_at": "2026-12-23T01:46:41Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-x86_64-unknown-linux-musl.tar.gz"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 111345017,
       "digest": "sha256:f1965d8cc3266d8b40a5e05bd81ce153434e4cc29bb431664a64e325c958e236",
-      "download_count": 33,
+      "download_count": 70,
       "created_at": "2026-12-23T01:46:37Z",
       "updated_at": "2026-12-23T01:46:42Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-package-x86_64-unknown-linux-musl.tar.zst"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 99750090,
       "digest": "sha256:3feef37932dac756babee8fd44d63cbf497d3d79de472a18e2c4d6b722c74f99",
-      "download_count": 49,
+      "download_count": 93,
       "created_at": "2026-12-23T01:45:38Z",
       "updated_at": "2026-12-23T01:45:42Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-x86_64-apple-darwin.tar.gz"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 71344466,
       "digest": "sha256:450b51925dbaafdfe54a4360207e77a93a56701dfd4a0816e92e9070453ac6bd",
-      "download_count": 25,
+      "download_count": 59,
       "created_at": "2026-12-23T01:45:40Z",
       "updated_at": "2026-12-23T01:45:43Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-x86_64-apple-darwin.zst"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 314024240,
       "digest": "sha256:18a9ac0a102050885511ed79ddf52617c18343a04a10887230f542ab410a4ccc",
-      "download_count": 148,
+      "download_count": 194,
       "created_at": "2026-12-23T01:46:00Z",
       "updated_at": "2026-12-23T01:46:12Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-x86_64-pc-windows-msvc.exe"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 105433151,
       "digest": "sha256:f184b8212ab60f6e9c392e1c4f821cf1303cc5de807bfa46b6aaddad9f78e9ba",
-      "download_count": 42,
+      "download_count": 89,
       "created_at": "2026-12-23T01:46:08Z",
       "updated_at": "2026-12-23T01:46:13Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-x86_64-pc-windows-msvc.exe.tar.gz"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 101984942,
       "digest": "sha256:a2ec36b3639631678caed46f9e8f389ba7448499659b0a66ca0059e1e81d6092",
-      "download_count": 116,
+      "download_count": 215,
       "created_at": "2026-12-23T01:46:08Z",
       "updated_at": "2026-12-23T01:46:12Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-x86_64-pc-windows-msvc.exe.zip"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 78069192,
       "digest": "sha256:4c08015e6b4deec685ccf2731019f82ae2ae37b06461d3e09ec2886ad8a10a70",
-      "download_count": 27,
+      "download_count": 66,
       "created_at": "2026-12-23T01:46:09Z",
       "updated_at": "2026-12-23T01:46:12Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-x86_64-pc-windows-msvc.exe.zst"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 8489,
       "digest": "sha256:b1d32a13178be739c8e5bcb490518b4a98342c024bf7bdddc592b69d059d158f",
-      "download_count": 30,
+      "download_count": 67,
       "created_at": "2026-12-23T01:46:42Z",
       "updated_at": "2026-12-23T01:46:42Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-x86_64-unknown-linux-musl.sigstore"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 96185472,
       "digest": "sha256:b753c409f23441075a02d01a30903f6f81297e85af0a2e53c6caed366800ce2b",
-      "download_count": 83,
+      "download_count": 151,
       "created_at": "2026-12-23T01:46:42Z",
       "updated_at": "2026-12-23T01:46:46Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-x86_64-unknown-linux-musl.tar.gz"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 70012576,
       "digest": "sha256:0243e38522b1f7397e14953dfe8406e4e3024d4fbd56a83480386e544a6af51d",
-      "download_count": 29,
+      "download_count": 72,
       "created_at": "2026-12-23T01:46:43Z",
       "updated_at": "2026-12-23T01:46:46Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-app-server-x86_64-unknown-linux-musl.zst"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 21062385,
       "digest": "sha256:b8dc20675bfee798e749282fdafda71fb7a8c0344c827e17ae51b522b97ce602",
-      "download_count": 593,
+      "download_count": 951,
       "created_at": "2026-12-23T01:43:56Z",
       "updated_at": "2026-12-23T01:43:58Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-aarch64-apple-darwin.tar.gz"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 15703506,
       "digest": "sha256:6188c13ec8b970e09ecd038af1d4ea3c382a9084598ff780a181c3f84fb5036f",
-      "download_count": 39,
+      "download_count": 80,
       "created_at": "2026-12-23T01:43:58Z",
       "updated_at": "2026-12-23T01:44:00Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-aarch64-apple-darwin.zst"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 63601456,
       "digest": "sha256:6d2a3f9430f9be8572c0e7de85015168d98d45ee46dd507abb79f7bbf7d733b0",
-      "download_count": 41,
+      "download_count": 84,
       "created_at": "2026-12-23T01:44:28Z",
       "updated_at": "2026-12-23T01:44:30Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-aarch64-pc-windows-msvc.exe"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 25150104,
       "digest": "sha256:79c85baa3bd23b5df9f677d81a3058f102bb258a9050079529ea1aa6a9fd03bb",
-      "download_count": 41,
+      "download_count": 85,
       "created_at": "2026-12-23T01:44:28Z",
       "updated_at": "2026-12-23T01:44:30Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-aarch64-pc-windows-msvc.exe.tar.gz"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 24423615,
       "digest": "sha256:17ae4a526dc8b3f68c9a836543d66a58d4898b4bb712ee83b57b3efbce1fd324",
-      "download_count": 42,
+      "download_count": 86,
       "created_at": "2026-12-23T01:44:29Z",
       "updated_at": "2026-12-23T01:44:31Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-aarch64-pc-windows-msvc.exe.zip"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 19404505,
       "digest": "sha256:d5e528b895359444ca1025e4e7d49231dd7b02b6e8dfdb0b023fe2c315b3e303",
-      "download_count": 25,
+      "download_count": 59,
       "created_at": "2026-12-23T01:44:29Z",
       "updated_at": "2026-12-23T01:44:31Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-aarch64-pc-windows-msvc.exe.zst"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:055edc57df36f3a04d046104255e2346247a45ef806a861193d310ddae7d1752",
-      "download_count": 36,
+      "download_count": 80,
       "created_at": "2026-12-23T01:44:53Z",
       "updated_at": "2026-12-23T01:44:53Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-aarch64-unknown-linux-musl.sigstore"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 23454562,
       "digest": "sha256:e8bf862489d767f387807ddfd3b1c2c5fd51ecfba38d9fc432a35c83b92590e8",
-      "download_count": 471,
+      "download_count": 788,
       "created_at": "2026-12-23T01:44:54Z",
       "updated_at": "2026-12-23T01:44:55Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-aarch64-unknown-linux-musl.tar.gz"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 17935810,
       "digest": "sha256:61a8ff5b6fcd450c02ed18e01eb3e166038893dab7ca0d61cc16f1835aa444cb",
-      "download_count": 24,
+      "download_count": 62,
       "created_at": "2026-12-23T01:44:55Z",
       "updated_at": "2026-12-23T01:44:56Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-aarch64-unknown-linux-musl.zst"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 22649381,
       "digest": "sha256:f9e52f39d3da0b3c915eeb908d3e9303f2a4212d2df35ce7cdc9a3e075a0e6b6",
-      "download_count": 133,
+      "download_count": 233,
       "created_at": "2026-12-23T01:45:42Z",
       "updated_at": "2026-12-23T01:45:47Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-apple-darwin.tar.gz"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 17039693,
       "digest": "sha256:ca5377040d63be9a5c6de1d9be0a9c453359fe88504083a6b06a2b202d3e110c",
-      "download_count": 25,
+      "download_count": 59,
       "created_at": "2026-12-23T01:45:42Z",
       "updated_at": "2026-12-23T01:45:44Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-apple-darwin.zst"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 68006704,
       "digest": "sha256:117cfe4509a3f0510c40962d47e8032203caf97e3406a9d516306e92118e8936",
-      "download_count": 2310,
+      "download_count": 3179,
       "created_at": "2026-12-23T01:46:12Z",
       "updated_at": "2026-12-23T01:46:15Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-pc-windows-msvc.exe"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 26409418,
       "digest": "sha256:554f39c7b43a615e215697fbe63497cd1ed3f2428c640ba35208df56831f4f37",
-      "download_count": 1570,
+      "download_count": 2581,
       "created_at": "2026-12-23T01:46:13Z",
       "updated_at": "2026-12-23T01:46:14Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-pc-windows-msvc.exe.tar.gz"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 25664403,
       "digest": "sha256:452f3abd6f12c49dce3708fdef7a3a4eba0a0255bcb2fa03263de54da4163dc1",
-      "download_count": 175,
+      "download_count": 276,
       "created_at": "2026-12-23T01:46:13Z",
       "updated_at": "2026-12-23T01:46:15Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-pc-windows-msvc.exe.zip"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 20549263,
       "digest": "sha256:f3aca50f18a4690eaa1538729f9d0c3604c2f790db206e5c54e822f5e789467d",
-      "download_count": 38,
+      "download_count": 76,
       "created_at": "2026-12-23T01:46:13Z",
       "updated_at": "2026-12-23T01:46:15Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-pc-windows-msvc.exe.zst"
@@ -2551,7 +2551,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:cfa853264bacfb7eba391954d1177098c553bccae7edecded1327174674de911",
-      "download_count": 71,
+      "download_count": 137,
       "created_at": "2026-12-23T01:46:46Z",
       "updated_at": "2026-12-23T01:46:47Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-unknown-linux-musl.sigstore"
@@ -2587,7 +2587,7 @@
       "state": "uploaded",
       "size": 23152280,
       "digest": "sha256:2de8c46ca180946201e04e0ccbdadc595c859b95a4530310ae07b9e6a9636c98",
-      "download_count": 1984,
+      "download_count": 3573,
       "created_at": "2026-12-23T01:46:47Z",
       "updated_at": "2026-12-23T01:46:48Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz"
@@ -2623,7 +2623,7 @@
       "state": "uploaded",
       "size": 17892255,
       "digest": "sha256:a80f727ee1738e0814640e747b6d3c10b9becd88d9db1e1c5be27c86ff37982b",
-      "download_count": 58,
+      "download_count": 107,
       "created_at": "2026-12-23T01:46:47Z",
       "updated_at": "2026-12-23T01:46:49Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-code-mode-host-x86_64-unknown-linux-musl.zst"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 1338,
       "digest": "sha256:b159af0c00ae6e4b9234f077a797ce0ef578876dbb77f4ef0ad2d34d2a8077e5",
-      "download_count": 46,
+      "download_count": 125,
       "created_at": "2026-12-23T01:48:52Z",
       "updated_at": "2026-12-23T01:48:53Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-command-runner"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 2011440,
       "digest": "sha256:ee90d9d2eea4427b995dc9e39b2fe34d19ec29f44002037437c30efd397adc56",
-      "download_count": 41,
+      "download_count": 86,
       "created_at": "2026-12-23T01:44:30Z",
       "updated_at": "2026-12-23T01:44:31Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-command-runner-aarch64-pc-windows-msvc.exe"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 894010,
       "digest": "sha256:d1e4079ec4d1e4ca5065e2db04329a4bb63ded0b46084b8fa8161041e9a716bc",
-      "download_count": 38,
+      "download_count": 82,
       "created_at": "2026-12-23T01:44:31Z",
       "updated_at": "2026-12-23T01:44:31Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-command-runner-aarch64-pc-windows-msvc.exe.tar.gz"
@@ -2767,7 +2767,7 @@
       "state": "uploaded",
       "size": 868591,
       "digest": "sha256:71fba272bdcd849033670650457ec83318a3162e368ee9eac1c881dee98385f8",
-      "download_count": 40,
+      "download_count": 83,
       "created_at": "2026-12-23T01:44:31Z",
       "updated_at": "2026-12-23T01:44:32Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-command-runner-aarch64-pc-windows-msvc.exe.zip"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 761445,
       "digest": "sha256:97fd80a62e7a9f740d6a8bf1e92ef044b345ced0453a84f02acd66ac2f892532",
-      "download_count": 25,
+      "download_count": 59,
       "created_at": "2026-12-23T01:44:31Z",
       "updated_at": "2026-12-23T01:44:32Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-command-runner-aarch64-pc-windows-msvc.exe.zst"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 2296624,
       "digest": "sha256:5433b855171d9ee40a76636640fb85a8f036617b63326abfee1a0ad0278a8039",
-      "download_count": 117,
+      "download_count": 442,
       "created_at": "2026-12-23T01:46:15Z",
       "updated_at": "2026-12-23T01:46:15Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-command-runner-x86_64-pc-windows-msvc.exe"
@@ -2875,7 +2875,7 @@
       "state": "uploaded",
       "size": 1029967,
       "digest": "sha256:cebb7b0b668a8110c6507f3800f0758367206893a2a217efe9179b783a8f73ad",
-      "download_count": 91,
+      "download_count": 161,
       "created_at": "2026-12-23T01:46:15Z",
       "updated_at": "2026-12-23T01:46:16Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-command-runner-x86_64-pc-windows-msvc.exe.tar.gz"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 1000954,
       "digest": "sha256:e0349f2a93f0a644ca9e1f875699cb864806eff6ea18b066020d8016137d4e87",
-      "download_count": 153,
+      "download_count": 242,
       "created_at": "2026-12-23T01:46:15Z",
       "updated_at": "2026-12-23T01:46:16Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-command-runner-x86_64-pc-windows-msvc.exe.zip"
@@ -2947,7 +2947,7 @@
       "state": "uploaded",
       "size": 886561,
       "digest": "sha256:6cf38c28199153b2e776e5475ece34dda48b0abd4bb293908cc6833e0f688d53",
-      "download_count": 29,
+      "download_count": 64,
       "created_at": "2026-12-23T01:46:16Z",
       "updated_at": "2026-12-23T01:46:16Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-command-runner-x86_64-pc-windows-msvc.exe.zst"
@@ -2983,7 +2983,7 @@
       "state": "uploaded",
       "size": 25195894,
       "digest": "sha256:860eda0ee29bc19f8f9b4e1eae1799b169b0b5efaf411c3d75f09e0a97d9eddf",
-      "download_count": 65,
+      "download_count": 129,
       "created_at": "2026-12-23T01:43:59Z",
       "updated_at": "2026-12-23T01:44:01Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-aarch64-apple-darwin.tar.gz"
@@ -3019,7 +3019,7 @@
       "state": "uploaded",
       "size": 17676670,
       "digest": "sha256:bdc26e0ed22f58e4dc7cdb26937b55a85dd633ab35bad2083ca76ba2cdc635ce",
-      "download_count": 23,
+      "download_count": 56,
       "created_at": "2026-12-23T01:44:00Z",
       "updated_at": "2026-12-23T01:44:02Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-aarch64-apple-darwin.zst"
@@ -3055,7 +3055,7 @@
       "state": "uploaded",
       "size": 74187056,
       "digest": "sha256:a7193dca57f039eecd84b18a09560d2bf5b85a1c9296be8c9c73028243d50104",
-      "download_count": 41,
+      "download_count": 87,
       "created_at": "2026-12-23T01:44:31Z",
       "updated_at": "2026-12-23T01:44:35Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-aarch64-pc-windows-msvc.exe"
@@ -3091,7 +3091,7 @@
       "state": "uploaded",
       "size": 26884191,
       "digest": "sha256:19b8b688a4874bd71cd04e2451d3b1fb6912f748b3dc5e624d08a779529c957b",
-      "download_count": 38,
+      "download_count": 81,
       "created_at": "2026-12-23T01:44:32Z",
       "updated_at": "2026-12-23T01:44:34Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-aarch64-pc-windows-msvc.exe.tar.gz"
@@ -3127,7 +3127,7 @@
       "state": "uploaded",
       "size": 26192890,
       "digest": "sha256:eac6258477f5e4b4679e53efcedd4553ade68b5999253ec19934fada65529273",
-      "download_count": 42,
+      "download_count": 89,
       "created_at": "2026-12-23T01:44:32Z",
       "updated_at": "2026-12-23T01:44:34Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-aarch64-pc-windows-msvc.exe.zip"
@@ -3163,7 +3163,7 @@
       "state": "uploaded",
       "size": 19597048,
       "digest": "sha256:2012d36456438107794e1e6a856224a523c1b43e140b963b4fa4f396f4338623",
-      "download_count": 23,
+      "download_count": 56,
       "created_at": "2026-12-23T01:44:32Z",
       "updated_at": "2026-12-23T01:44:34Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-aarch64-pc-windows-msvc.exe.zst"
@@ -3199,7 +3199,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:077f1d8ee7bdfddcf9b09fd8c727a93e422d4798194db4f4f0ad9cee9198cff2",
-      "download_count": 24,
+      "download_count": 60,
       "created_at": "2026-12-23T01:44:56Z",
       "updated_at": "2026-12-23T01:44:56Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-aarch64-unknown-linux-musl.sigstore"
@@ -3235,7 +3235,7 @@
       "state": "uploaded",
       "size": 30030185,
       "digest": "sha256:31fc00bae5fbf2b33fc518b435374ac5fc2be8ee96d41f251813f62fe238b857",
-      "download_count": 50,
+      "download_count": 105,
       "created_at": "2026-12-23T01:44:56Z",
       "updated_at": "2026-12-23T01:44:59Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-aarch64-unknown-linux-musl.tar.gz"
@@ -3271,7 +3271,7 @@
       "state": "uploaded",
       "size": 21616458,
       "digest": "sha256:f6c319c450120c3af399b4b6b7408c2c8535c88864f4a7c6f648a88987662265",
-      "download_count": 23,
+      "download_count": 72,
       "created_at": "2026-12-23T01:44:56Z",
       "updated_at": "2026-12-23T01:44:58Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-aarch64-unknown-linux-musl.zst"
@@ -3307,7 +3307,7 @@
       "state": "uploaded",
       "size": 27347285,
       "digest": "sha256:02c610b6061805dc5210f016feac1199d6b014a1610e2e881a160c6d9052a7f7",
-      "download_count": 42,
+      "download_count": 87,
       "created_at": "2026-12-23T01:45:44Z",
       "updated_at": "2026-12-23T01:45:45Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-x86_64-apple-darwin.tar.gz"
@@ -3343,7 +3343,7 @@
       "state": "uploaded",
       "size": 19319592,
       "digest": "sha256:09b221d421e4f194635eba80e964017fc685a4acd2d6ea28c53c92f57068ffc2",
-      "download_count": 23,
+      "download_count": 57,
       "created_at": "2026-12-23T01:45:44Z",
       "updated_at": "2026-12-23T01:45:46Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-x86_64-apple-darwin.zst"
@@ -3379,7 +3379,7 @@
       "state": "uploaded",
       "size": 87433520,
       "digest": "sha256:967a30b8c39b06985e5b2526dc14f6b2f4c53570bfb7f2cda7e100798ff74734",
-      "download_count": 68,
+      "download_count": 117,
       "created_at": "2026-12-23T01:46:16Z",
       "updated_at": "2026-12-23T01:46:20Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-x86_64-pc-windows-msvc.exe"
@@ -3415,7 +3415,7 @@
       "state": "uploaded",
       "size": 29344090,
       "digest": "sha256:0dcceaed1ef227cb025c8bfe266aaecd8cf71684d00d47addf5f2c059a69c2d2",
-      "download_count": 52,
+      "download_count": 103,
       "created_at": "2026-12-23T01:46:16Z",
       "updated_at": "2026-12-23T01:46:19Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-x86_64-pc-windows-msvc.exe.tar.gz"
@@ -3451,7 +3451,7 @@
       "state": "uploaded",
       "size": 28467043,
       "digest": "sha256:771cf8649af978649f0d3687555814887befe3917a0a11d1b6ed209f782f6d1f",
-      "download_count": 133,
+      "download_count": 207,
       "created_at": "2026-12-23T01:46:17Z",
       "updated_at": "2026-12-23T01:46:19Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-x86_64-pc-windows-msvc.exe.zip"
@@ -3487,7 +3487,7 @@
       "state": "uploaded",
       "size": 21285263,
       "digest": "sha256:c2eb710e05635a191faf03468c084564933cc2590c484c6542b6b65d0aad845d",
-      "download_count": 26,
+      "download_count": 62,
       "created_at": "2026-12-23T01:46:17Z",
       "updated_at": "2026-12-23T01:46:18Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-x86_64-pc-windows-msvc.exe.zst"
@@ -3523,7 +3523,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:c665fb5d8b24f5f3ab882a0b8b1b4c56c43823a53d96aaabd31097c2fb784e9e",
-      "download_count": 32,
+      "download_count": 79,
       "created_at": "2026-12-23T01:46:47Z",
       "updated_at": "2026-12-23T01:46:48Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-x86_64-unknown-linux-musl.sigstore"
@@ -3559,7 +3559,7 @@
       "state": "uploaded",
       "size": 29826703,
       "digest": "sha256:dc8de0927af39185520bdbdba8c30854dc33ba1c609da7708d6ac2b91f7deab8",
-      "download_count": 200,
+      "download_count": 406,
       "created_at": "2026-12-23T01:46:48Z",
       "updated_at": "2026-12-23T01:46:50Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-x86_64-unknown-linux-musl.tar.gz"
@@ -3595,7 +3595,7 @@
       "state": "uploaded",
       "size": 21611107,
       "digest": "sha256:c65d68c4e9de36535b54eaf4ba19752aaa554c39351015b24e0b19d23c414148",
-      "download_count": 30,
+      "download_count": 70,
       "created_at": "2026-12-23T01:46:49Z",
       "updated_at": "2026-12-23T01:46:50Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-exec-server-x86_64-unknown-linux-musl.zst"
@@ -3631,7 +3631,7 @@
       "state": "uploaded",
       "size": 4956,
       "digest": "sha256:e901cbeba1224d545f653b84c7e15c105f0d20e249834c0ab6e525b0cbac6524",
-      "download_count": 674,
+      "download_count": 1178,
       "created_at": "2026-12-23T01:45:03Z",
       "updated_at": "2026-12-23T01:45:03Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-npm-0.180.0.tgz"
@@ -3667,7 +3667,7 @@
       "state": "uploaded",
       "size": 147801584,
       "digest": "sha256:d1aceda1320d5ef95be559d97745e5d3c9034989377f0840efa3bd6b3c5c0e94",
-      "download_count": 590,
+      "download_count": 904,
       "created_at": "2026-12-23T01:45:03Z",
       "updated_at": "2026-12-23T01:45:28Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-npm-darwin-arm64-0.180.0.tgz"
@@ -3703,7 +3703,7 @@
       "state": "uploaded",
       "size": 159255419,
       "digest": "sha256:d02fed5ece3dce52df303440474dc1a747327a5c7e490541ed13a5652902daa7",
-      "download_count": 54,
+      "download_count": 84,
       "created_at": "2026-12-23T01:45:04Z",
       "updated_at": "2026-12-23T01:45:19Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-npm-darwin-x64-0.180.0.tgz"
@@ -3739,7 +3739,7 @@
       "state": "uploaded",
       "size": 165824016,
       "digest": "sha256:c023b0091a4ecbd300f3dccdda38c65b325149569afd3b23878a151ee6372c12",
-      "download_count": 234,
+      "download_count": 275,
       "created_at": "2026-12-23T01:45:04Z",
       "updated_at": "2026-12-23T01:45:28Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-npm-linux-arm64-0.180.0.tgz"
@@ -3775,7 +3775,7 @@
       "state": "uploaded",
       "size": 163489578,
       "digest": "sha256:237ce4730665925c4d49d870daf3a26605a24fdc60987abc939c47085ab44571",
-      "download_count": 1225,
+      "download_count": 1729,
       "created_at": "2026-12-23T01:45:04Z",
       "updated_at": "2026-12-23T01:45:12Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-npm-linux-x64-0.180.0.tgz"
@@ -3811,7 +3811,7 @@
       "state": "uploaded",
       "size": 160998024,
       "digest": "sha256:5447ce51ce4c8609e9f662850a57fa13b692d265857ff82937a1d46d490068c7",
-      "download_count": 34,
+      "download_count": 48,
       "created_at": "2026-12-23T01:45:05Z",
       "updated_at": "2026-12-23T01:45:12Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-npm-win32-arm64-0.180.0.tgz"
@@ -3847,7 +3847,7 @@
       "state": "uploaded",
       "size": 173135347,
       "digest": "sha256:a268036769577a16341c3adfa83671ad659d18e955f8293ef803ef8ada7774ed",
-      "download_count": 191,
+      "download_count": 276,
       "created_at": "2026-12-23T01:45:12Z",
       "updated_at": "2026-12-23T01:45:20Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-npm-win32-x64-0.180.0.tgz"
@@ -3883,7 +3883,7 @@
       "state": "uploaded",
       "size": 177929905,
       "digest": "sha256:5f97f7d00c22de7823bfd2da5561a0f76c444749b7b0917fd6ffaa33831934b1",
-      "download_count": 74122,
+      "download_count": 106322,
       "created_at": "2026-12-23T01:44:01Z",
       "updated_at": "2026-12-23T01:44:08Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-apple-darwin.tar.gz"
@@ -3919,7 +3919,7 @@
       "state": "uploaded",
       "size": 128548170,
       "digest": "sha256:71ae35d2c41327451155aa73493bf8e4836dd38efb7fad8a4291eefb2498dd8d",
-      "download_count": 120,
+      "download_count": 211,
       "created_at": "2026-12-23T01:44:01Z",
       "updated_at": "2026-12-23T01:44:06Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-apple-darwin.tar.zst"
@@ -3955,7 +3955,7 @@
       "state": "uploaded",
       "size": 193367123,
       "digest": "sha256:9cffd269f31e71f7910ce3f1517a272a931cd9a57fedc087a6e31dbae67130bd",
-      "download_count": 357,
+      "download_count": 617,
       "created_at": "2026-12-23T01:44:32Z",
       "updated_at": "2026-12-23T01:44:52Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-pc-windows-msvc.tar.gz"
@@ -3991,7 +3991,7 @@
       "state": "uploaded",
       "size": 145430233,
       "digest": "sha256:3d417094e178c13a33881f8f80abd82d23e1c63d7b344675f6b7b1f842018c8f",
-      "download_count": 16,
+      "download_count": 26,
       "created_at": "2026-12-23T01:44:34Z",
       "updated_at": "2026-12-23T01:44:39Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-pc-windows-msvc.tar.zst"
@@ -4027,7 +4027,7 @@
       "state": "uploaded",
       "size": 201463014,
       "digest": "sha256:bb96fb69894e0047233cb116a231cb14048c48245dd3a78cc4133925e5c580d8",
-      "download_count": 7185,
+      "download_count": 12085,
       "created_at": "2026-12-23T01:44:57Z",
       "updated_at": "2026-12-23T01:45:05Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-unknown-linux-musl.tar.gz"
@@ -4063,7 +4063,7 @@
       "state": "uploaded",
       "size": 8489,
       "digest": "sha256:6b62c8824d8a011a4e34af8c6c7adcdbc210e24b07a6038de6bae8d768cd7a50",
-      "download_count": 718,
+      "download_count": 2308,
       "created_at": "2026-12-23T01:44:57Z",
       "updated_at": "2026-12-23T01:44:57Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-unknown-linux-musl.tar.gz.sigstore"
@@ -4099,7 +4099,7 @@
       "state": "uploaded",
       "size": 147341531,
       "digest": "sha256:58393b77b5b96e8cfdb713c095e022d1d8ae830eb24a4fec857e5de3a1d9fc1a",
-      "download_count": 230,
+      "download_count": 475,
       "created_at": "2026-12-23T01:44:58Z",
       "updated_at": "2026-12-23T01:45:03Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-unknown-linux-musl.tar.zst"
@@ -4135,7 +4135,7 @@
       "state": "uploaded",
       "size": 8489,
       "digest": "sha256:00f23f15770fcccecaa667f6c4872b26a41a62e21686f7b002c4c2f8aa1f6428",
-      "download_count": 25,
+      "download_count": 60,
       "created_at": "2026-12-23T01:44:58Z",
       "updated_at": "2026-12-23T01:44:59Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-aarch64-unknown-linux-musl.tar.zst.sigstore"
@@ -4171,7 +4171,7 @@
       "state": "uploaded",
       "size": 192443768,
       "digest": "sha256:e3f772f590c2faf3bfee44c96b3c24f6491cc5b142356a32a567110afede27de",
-      "download_count": 7585,
+      "download_count": 10775,
       "created_at": "2026-12-23T01:45:46Z",
       "updated_at": "2026-12-23T01:45:55Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-apple-darwin.tar.gz"
@@ -4207,7 +4207,7 @@
       "state": "uploaded",
       "size": 141060743,
       "digest": "sha256:45fd132d7107d418c52315964a6e207ee6ac5072b745c94222e6330096c99811",
-      "download_count": 21,
+      "download_count": 36,
       "created_at": "2026-12-23T01:45:46Z",
       "updated_at": "2026-12-23T01:45:56Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-apple-darwin.tar.zst"
@@ -4243,7 +4243,7 @@
       "state": "uploaded",
       "size": 209374184,
       "digest": "sha256:d2a45511115ca306fe7827d55e202af3ac25a200962a6ac4cdbb35a621dcfa8b",
-      "download_count": 40552,
+      "download_count": 54533,
       "created_at": "2026-12-23T01:46:18Z",
       "updated_at": "2026-12-23T01:46:26Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-pc-windows-msvc.tar.gz"
@@ -4279,7 +4279,7 @@
       "state": "uploaded",
       "size": 157208712,
       "digest": "sha256:7a114fff005259e0e23181cd03965c6287ebce5ec77d8bce9b410e2a48542076",
-      "download_count": 202,
+      "download_count": 320,
       "created_at": "2026-12-23T01:46:19Z",
       "updated_at": "2026-12-23T01:46:27Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-pc-windows-msvc.tar.zst"
@@ -4315,7 +4315,7 @@
       "state": "uploaded",
       "size": 199672769,
       "digest": "sha256:2cb8bcc392ab7d5a18e767bbd7350fbd88d499ada25d6ba7baaf33dc10b70cb2",
-      "download_count": 49621,
+      "download_count": 79528,
       "created_at": "2026-12-23T01:46:49Z",
       "updated_at": "2026-12-23T01:46:57Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-unknown-linux-musl.tar.gz"
@@ -4351,7 +4351,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:d3d593943e613944cdff27fd69d4435115d5214ee4220850b85ccdedf8093f55",
-      "download_count": 2934,
+      "download_count": 5136,
       "created_at": "2026-12-23T01:46:49Z",
       "updated_at": "2026-12-23T01:46:49Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-unknown-linux-musl.tar.gz.sigstore"
@@ -4387,7 +4387,7 @@
       "state": "uploaded",
       "size": 148200517,
       "digest": "sha256:dcc97abc0a36f577c9705f9906e3fdfb041561389dacf1e1ed18e3f09f0128a1",
-      "download_count": 853,
+      "download_count": 1329,
       "created_at": "2026-12-23T01:46:50Z",
       "updated_at": "2026-12-23T01:47:06Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-unknown-linux-musl.tar.zst"
@@ -4423,7 +4423,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:6d67bedacb081c659e8bdfed02f45261cb111edbbc02510f36b456d2d38f3aac",
-      "download_count": 55,
+      "download_count": 100,
       "created_at": "2026-12-23T01:46:50Z",
       "updated_at": "2026-12-23T01:46:51Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package-x86_64-unknown-linux-musl.tar.zst.sigstore"
@@ -4459,7 +4459,7 @@
       "state": "uploaded",
       "size": 1631,
       "digest": "sha256:97feec06039bf98bfc09b38d3ee88e713e1ad1649f3bd5061cc2280100f340fc",
-      "download_count": 127612,
+      "download_count": 223351,
       "created_at": "2026-12-23T01:45:02Z",
       "updated_at": "2026-12-23T01:45:02Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-package_SHA256SUMS"
@@ -4495,7 +4495,7 @@
       "state": "uploaded",
       "size": 1317,
       "digest": "sha256:b5079b4a4f45691dad5a8c396d91aef2d4802234e3294fb9e39fd489079ba7fa",
-      "download_count": 42,
+      "download_count": 111,
       "created_at": "2026-12-23T01:49:09Z",
       "updated_at": "2026-12-23T01:49:09Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-provisioned"
@@ -4531,7 +4531,7 @@
       "state": "uploaded",
       "size": 177941187,
       "digest": "sha256:681287b485d2729f420ab243b8bab8b99354db8b4c960c469d356ecffb71e49b",
-      "download_count": 42,
+      "download_count": 58,
       "created_at": "2026-12-23T01:45:16Z",
       "updated_at": "2026-12-23T01:45:22Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-provisioned-package-aarch64-apple-darwin.tar.gz"
@@ -4567,7 +4567,7 @@
       "state": "uploaded",
       "size": 192439773,
       "digest": "sha256:fbf5b71e04ffbb13b1f44c49d47a39fe9cb08f61bfcedbd9509c3c1ff8ab54f0",
-      "download_count": 27,
+      "download_count": 39,
       "created_at": "2026-12-23T01:45:20Z",
       "updated_at": "2026-12-23T01:45:26Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-provisioned-package-x86_64-apple-darwin.tar.gz"
@@ -4603,7 +4603,7 @@
       "state": "uploaded",
       "size": 3893,
       "digest": "sha256:8d78219bfbff1454866da3683bf9bb6d4d44e797ac40fe428b43b83fb3c50e96",
-      "download_count": 39,
+      "download_count": 106,
       "created_at": "2026-12-23T01:48:48Z",
       "updated_at": "2026-12-23T01:48:48Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy"
@@ -4639,7 +4639,7 @@
       "state": "uploaded",
       "size": 3772309,
       "digest": "sha256:0810b97cabe8400c060da52fbe49a4d2c9ba140f1b5e24b45aaf4e61c5d65fda",
-      "download_count": 42,
+      "download_count": 87,
       "created_at": "2026-12-23T01:44:02Z",
       "updated_at": "2026-12-23T01:44:04Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-aarch64-apple-darwin.tar.gz"
@@ -4675,7 +4675,7 @@
       "state": "uploaded",
       "size": 2752961,
       "digest": "sha256:51c7f2c0a1033cb27bcd7d17e4991754b6c7d2afd73a481fa1e38cddf9516f8b",
-      "download_count": 24,
+      "download_count": 59,
       "created_at": "2026-12-23T01:44:04Z",
       "updated_at": "2026-12-23T01:44:05Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-aarch64-apple-darwin.zst"
@@ -4711,7 +4711,7 @@
       "state": "uploaded",
       "size": 8739120,
       "digest": "sha256:c39846b5b40ba6341a04befcc564a725342538749d4fd121ba71d69ee3474ed7",
-      "download_count": 38,
+      "download_count": 81,
       "created_at": "2026-12-23T01:44:34Z",
       "updated_at": "2026-12-23T01:44:35Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-aarch64-pc-windows-msvc.exe"
@@ -4747,7 +4747,7 @@
       "state": "uploaded",
       "size": 4051369,
       "digest": "sha256:4817859799ccda96af0a629135931ce5dd285deae9a12fa578bb477e21df7b21",
-      "download_count": 36,
+      "download_count": 79,
       "created_at": "2026-12-23T01:44:34Z",
       "updated_at": "2026-12-23T01:44:36Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-aarch64-pc-windows-msvc.exe.tar.gz"
@@ -4783,7 +4783,7 @@
       "state": "uploaded",
       "size": 3952564,
       "digest": "sha256:8cadf8741f60e51c7758a6cbf7307a5d57189bc1ef1e0df92593b79547fe0dd4",
-      "download_count": 38,
+      "download_count": 79,
       "created_at": "2026-12-23T01:44:35Z",
       "updated_at": "2026-12-23T01:44:37Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-aarch64-pc-windows-msvc.exe.zip"
@@ -4819,7 +4819,7 @@
       "state": "uploaded",
       "size": 3162150,
       "digest": "sha256:e5071e383bdced6c53f4fe56d8559369369f6d38a0939351ae3ce24e8ad81e05",
-      "download_count": 24,
+      "download_count": 59,
       "created_at": "2026-12-23T01:44:35Z",
       "updated_at": "2026-12-23T01:44:36Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-aarch64-pc-windows-msvc.exe.zst"
@@ -4855,7 +4855,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:ea2bec06f7ca5f4d885f881c663227ba8c3497eeacf28d52c74ae062649c1c72",
-      "download_count": 24,
+      "download_count": 59,
       "created_at": "2026-12-23T01:44:59Z",
       "updated_at": "2026-12-23T01:44:59Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-aarch64-unknown-linux-musl.sigstore"
@@ -4891,7 +4891,7 @@
       "state": "uploaded",
       "size": 6390794,
       "digest": "sha256:05f1361aa22b3c8852f3dacbb92881afda6de7b9773ac57dba3b8dfeddbe7f63",
-      "download_count": 43,
+      "download_count": 85,
       "created_at": "2026-12-23T01:44:59Z",
       "updated_at": "2026-12-23T01:45:00Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-aarch64-unknown-linux-musl.tar.gz"
@@ -4927,7 +4927,7 @@
       "state": "uploaded",
       "size": 5084719,
       "digest": "sha256:32ddf84c0d10ee6a2d99e9815e53638f9d94c88f93c68b2286433c159f8862ca",
-      "download_count": 24,
+      "download_count": 58,
       "created_at": "2026-12-23T01:45:00Z",
       "updated_at": "2026-12-23T01:45:01Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-aarch64-unknown-linux-musl.zst"
@@ -4963,7 +4963,7 @@
       "state": "uploaded",
       "size": 28015756,
       "digest": "sha256:a6617cba26e2412789f70c4a08eb6316a98552e8f1007ac3bb4c06a33eb9126f",
-      "download_count": 37,
+      "download_count": 83,
       "created_at": "2026-12-23T01:45:12Z",
       "updated_at": "2026-12-23T01:45:15Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-npm-0.180.0.tgz"
@@ -4999,7 +4999,7 @@
       "state": "uploaded",
       "size": 4137810,
       "digest": "sha256:2cd23b78e280044995488350d45bc7ffd1cb22c259722e16d5d985e765affcac",
-      "download_count": 40,
+      "download_count": 81,
       "created_at": "2026-12-23T01:45:48Z",
       "updated_at": "2026-12-23T01:45:49Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-x86_64-apple-darwin.tar.gz"
@@ -5035,7 +5035,7 @@
       "state": "uploaded",
       "size": 3015245,
       "digest": "sha256:2a0c280dcb0767496b753f3d199aed9bfe7b62d8c7d19c05496d5de2417314a0",
-      "download_count": 24,
+      "download_count": 58,
       "created_at": "2026-12-23T01:45:49Z",
       "updated_at": "2026-12-23T01:45:50Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-x86_64-apple-darwin.zst"
@@ -5071,7 +5071,7 @@
       "state": "uploaded",
       "size": 9725744,
       "digest": "sha256:431edaf32aeeea44af103668ecbb636337c5b0f4037a6a9abec3441d0f755129",
-      "download_count": 45,
+      "download_count": 94,
       "created_at": "2026-12-23T01:46:19Z",
       "updated_at": "2026-12-23T01:46:22Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-x86_64-pc-windows-msvc.exe"
@@ -5107,7 +5107,7 @@
       "state": "uploaded",
       "size": 4262488,
       "digest": "sha256:df32a081363b1930b4601d73ba0ab163763910bdfc6b3c282addb779e484b5c1",
-      "download_count": 36,
+      "download_count": 79,
       "created_at": "2026-12-23T01:46:21Z",
       "updated_at": "2026-12-23T01:46:21Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-x86_64-pc-windows-msvc.exe.tar.gz"
@@ -5143,7 +5143,7 @@
       "state": "uploaded",
       "size": 4149208,
       "digest": "sha256:7bcda2e1b3027fb63d8d6833e46180bf86762a60937360a8ea6eaa6b1ac4ad41",
-      "download_count": 43,
+      "download_count": 87,
       "created_at": "2026-12-23T01:46:22Z",
       "updated_at": "2026-12-23T01:46:23Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-x86_64-pc-windows-msvc.exe.zip"
@@ -5179,7 +5179,7 @@
       "state": "uploaded",
       "size": 3335759,
       "digest": "sha256:717f7f49e0909de134fdb4762e2c29056672f4f1ef3a3135de663dc2239cbfc8",
-      "download_count": 25,
+      "download_count": 59,
       "created_at": "2026-12-23T01:46:22Z",
       "updated_at": "2026-12-23T01:46:23Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-x86_64-pc-windows-msvc.exe.zst"
@@ -5215,7 +5215,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:9010f6c8e18fb3dfada7a4801d17159d46e6a93540e5cff87711d4d4811cf2a3",
-      "download_count": 24,
+      "download_count": 61,
       "created_at": "2026-12-23T01:46:51Z",
       "updated_at": "2026-12-23T01:46:51Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-x86_64-unknown-linux-musl.sigstore"
@@ -5251,7 +5251,7 @@
       "state": "uploaded",
       "size": 6301183,
       "digest": "sha256:8116ffe5e72772048c4f884aebc3ad1a9e207bea2f82cc16ab1745ef4e68d0a3",
-      "download_count": 53,
+      "download_count": 120,
       "created_at": "2026-12-23T01:46:51Z",
       "updated_at": "2026-12-23T01:46:52Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-x86_64-unknown-linux-musl.tar.gz"
@@ -5287,7 +5287,7 @@
       "state": "uploaded",
       "size": 4691108,
       "digest": "sha256:ad378dd97d15a0121350d6603324f127c940cc2efc61d2c014ab60b95f7d7c8f",
-      "download_count": 24,
+      "download_count": 59,
       "created_at": "2026-12-23T01:46:51Z",
       "updated_at": "2026-12-23T01:46:52Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-responses-api-proxy-x86_64-unknown-linux-musl.zst"
@@ -5323,7 +5323,7 @@
       "state": "uploaded",
       "size": 22286,
       "digest": "sha256:1cb5f15e6d9dfbe0db47ff56246bec1dba35bbd5485b16f649d828980a5c5c0e",
-      "download_count": 37,
+      "download_count": 78,
       "created_at": "2026-12-23T01:45:15Z",
       "updated_at": "2026-12-23T01:45:16Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-sdk-npm-0.180.0.tgz"
@@ -5359,7 +5359,7 @@
       "state": "uploaded",
       "size": 401780590,
       "digest": "sha256:667c12c90353a67a11edc4a46010e6b8f65ddce40b31094fce6e3ff1b6adc301",
-      "download_count": 21,
+      "download_count": 33,
       "created_at": "2026-12-23T01:43:43Z",
       "updated_at": "2026-12-23T01:44:01Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-symbols-aarch64-apple-darwin-app-server.tar.gz"
@@ -5395,7 +5395,7 @@
       "state": "uploaded",
       "size": 511351196,
       "digest": "sha256:9c7a97e12dd9884e768412306cdb86bb0def14fb7c02acce43d1a8baf9192305",
-      "download_count": 22,
+      "download_count": 35,
       "created_at": "2026-12-23T01:43:48Z",
       "updated_at": "2026-12-23T01:44:22Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-symbols-aarch64-apple-darwin.tar.gz"
@@ -5431,7 +5431,7 @@
       "state": "uploaded",
       "size": 754716879,
       "digest": "sha256:93ced4c3bfd8d83d7016def671cf65e48ce2e55248f4b3b5a55f36089eb2782e",
-      "download_count": 20,
+      "download_count": 33,
       "created_at": "2026-12-23T01:44:05Z",
       "updated_at": "2026-12-23T01:44:29Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-symbols-aarch64-pc-windows-msvc.tar.gz"
@@ -5467,7 +5467,7 @@
       "state": "uploaded",
       "size": 329776519,
       "digest": "sha256:3d59569c32aa4f59e05b379141a41587dd697a5c8b0738e1a0bb904aa5fa3afa",
-      "download_count": 23,
+      "download_count": 36,
       "created_at": "2026-12-23T01:44:40Z",
       "updated_at": "2026-12-23T01:44:55Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-symbols-aarch64-unknown-linux-musl-app-server.tar.gz"
@@ -5503,7 +5503,7 @@
       "state": "uploaded",
       "size": 416751350,
       "digest": "sha256:fd95909f829033ed70e7704270c7736bd22c4d1c65898b1978b420328aefa28c",
-      "download_count": 23,
+      "download_count": 37,
       "created_at": "2026-12-23T01:44:45Z",
       "updated_at": "2026-12-23T01:45:00Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-symbols-aarch64-unknown-linux-musl.tar.gz"
@@ -5539,7 +5539,7 @@
       "state": "uploaded",
       "size": 409195413,
       "digest": "sha256:c5ba99bba12feec910415f672056c13ab876067595ef4ab4c5a9c94e00ff72ce",
-      "download_count": 19,
+      "download_count": 31,
       "created_at": "2026-12-23T01:45:31Z",
       "updated_at": "2026-12-23T01:45:55Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-symbols-x86_64-apple-darwin-app-server.tar.gz"
@@ -5575,7 +5575,7 @@
       "state": "uploaded",
       "size": 519858666,
       "digest": "sha256:9a099f2c180a28f565cdc9ad0fd4dbca5e22a191c2e78574d4c361a8f8e3a170",
-      "download_count": 19,
+      "download_count": 31,
       "created_at": "2026-12-23T01:45:41Z",
       "updated_at": "2026-12-23T01:45:59Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-symbols-x86_64-apple-darwin.tar.gz"
@@ -5611,7 +5611,7 @@
       "state": "uploaded",
       "size": 774297112,
       "digest": "sha256:3c08991a55ed6946d85e0c1d339f06a8b3dc10b74d79849772171b525caba72e",
-      "download_count": 31,
+      "download_count": 47,
       "created_at": "2026-12-23T01:45:57Z",
       "updated_at": "2026-12-23T01:46:33Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-symbols-x86_64-pc-windows-msvc.tar.gz"
@@ -5647,7 +5647,7 @@
       "state": "uploaded",
       "size": 313857213,
       "digest": "sha256:64caeb97a40219b76d023ecee6b2d6e8e45ee9b82396be41dc15197cf01b4938",
-      "download_count": 19,
+      "download_count": 32,
       "created_at": "2026-12-23T01:46:34Z",
       "updated_at": "2026-12-23T01:46:44Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-symbols-x86_64-unknown-linux-musl-app-server.tar.gz"
@@ -5683,7 +5683,7 @@
       "state": "uploaded",
       "size": 399889382,
       "digest": "sha256:18a2c8a8b85564d896cfc37bd013220b8a21d6a1ce1cf3134b9b1d311bfff63b",
-      "download_count": 27,
+      "download_count": 40,
       "created_at": "2026-12-23T01:46:45Z",
       "updated_at": "2026-12-23T01:46:58Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-symbols-x86_64-unknown-linux-musl.tar.gz"
@@ -5719,7 +5719,7 @@
       "state": "uploaded",
       "size": 1405,
       "digest": "sha256:c7a1eb7bcfa6891faf55f0ce0e3a8db0ae55459327625845bb8cfe22f4d9ce92",
-      "download_count": 43,
+      "download_count": 117,
       "created_at": "2026-12-23T01:48:57Z",
       "updated_at": "2026-12-23T01:48:58Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-service"
@@ -5755,7 +5755,7 @@
       "state": "uploaded",
       "size": 48613168,
       "digest": "sha256:8fd9ca7476ba9237025b1c5e06b212b2ab4b7e31ab04e7954882f1f98387f8c2",
-      "download_count": 37,
+      "download_count": 81,
       "created_at": "2026-12-23T01:44:36Z",
       "updated_at": "2026-12-23T01:44:39Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-service-aarch64-pc-windows-msvc.exe"
@@ -5791,7 +5791,7 @@
       "state": "uploaded",
       "size": 17015172,
       "digest": "sha256:049e3f7e5302e57565ca5d38a02c3bb2353f3db1074df35d0ec21ea1d286e54e",
-      "download_count": 34,
+      "download_count": 76,
       "created_at": "2026-12-23T01:44:37Z",
       "updated_at": "2026-12-23T01:44:39Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-service-aarch64-pc-windows-msvc.exe.tar.gz"
@@ -5827,7 +5827,7 @@
       "state": "uploaded",
       "size": 16591043,
       "digest": "sha256:416f521fa17d56dd6cbb95c91969098ca56820aeaf89ed6b9c879e1fdc844996",
-      "download_count": 36,
+      "download_count": 77,
       "created_at": "2026-12-23T01:44:37Z",
       "updated_at": "2026-12-23T01:44:38Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-service-aarch64-pc-windows-msvc.exe.zip"
@@ -5863,7 +5863,7 @@
       "state": "uploaded",
       "size": 12653151,
       "digest": "sha256:9e48fa8da707f09dbffab69fde8ccadc4dfec12868b57081b12d91ee5e4d8365",
-      "download_count": 25,
+      "download_count": 58,
       "created_at": "2026-12-23T01:44:39Z",
       "updated_at": "2026-12-23T01:44:40Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-service-aarch64-pc-windows-msvc.exe.zst"
@@ -5899,7 +5899,7 @@
       "state": "uploaded",
       "size": 57654064,
       "digest": "sha256:aca1933136196901ee0d68370bb936e38d4306a5a0aa716db9413c3e58a8fd31",
-      "download_count": 66,
+      "download_count": 128,
       "created_at": "2026-12-23T01:46:24Z",
       "updated_at": "2026-12-23T01:46:27Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-service-x86_64-pc-windows-msvc.exe"
@@ -5935,7 +5935,7 @@
       "state": "uploaded",
       "size": 18732271,
       "digest": "sha256:8887cd22dc9fd6977925af496b6e25d982089674135ba2a9cf83761f6af6417e",
-      "download_count": 38,
+      "download_count": 85,
       "created_at": "2026-12-23T01:46:24Z",
       "updated_at": "2026-12-23T01:46:25Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-service-x86_64-pc-windows-msvc.exe.tar.gz"
@@ -5971,7 +5971,7 @@
       "state": "uploaded",
       "size": 18203766,
       "digest": "sha256:6bb5d3eb11910f30fa80da14a83a26365cb63305fcc20fd7037bb51789b17119",
-      "download_count": 122,
+      "download_count": 191,
       "created_at": "2026-12-23T01:46:25Z",
       "updated_at": "2026-12-23T01:46:27Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-service-x86_64-pc-windows-msvc.exe.zip"
@@ -6007,7 +6007,7 @@
       "state": "uploaded",
       "size": 13797536,
       "digest": "sha256:9201b4f5c5b6804465b488c9d608c1450cf71841445225c363215e8d156705f8",
-      "download_count": 28,
+      "download_count": 63,
       "created_at": "2026-12-23T01:46:26Z",
       "updated_at": "2026-12-23T01:46:28Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-service-x86_64-pc-windows-msvc.exe.zst"
@@ -6043,7 +6043,7 @@
       "state": "uploaded",
       "size": 1389,
       "digest": "sha256:4ff1580624aca0e7c2ffd7442ee6b8ece5029dd2c1652f08472b32f5352c01e4",
-      "download_count": 53,
+      "download_count": 132,
       "created_at": "2026-12-23T01:48:55Z",
       "updated_at": "2026-12-23T01:48:55Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-setup"
@@ -6079,7 +6079,7 @@
       "state": "uploaded",
       "size": 7731504,
       "digest": "sha256:83cdba8f4eaf48052d9b3d818a921289cb5738a7842eaa744a3141b0d26af2bc",
-      "download_count": 41,
+      "download_count": 86,
       "created_at": "2026-12-23T01:44:39Z",
       "updated_at": "2026-12-23T01:44:40Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-setup-aarch64-pc-windows-msvc.exe"
@@ -6115,7 +6115,7 @@
       "state": "uploaded",
       "size": 3297914,
       "digest": "sha256:0c45a793f8b3e077a15fdca5b6f3264fa45a490935eab7942aabc034ad78ed47",
-      "download_count": 35,
+      "download_count": 78,
       "created_at": "2026-12-23T01:44:39Z",
       "updated_at": "2026-12-23T01:44:40Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-setup-aarch64-pc-windows-msvc.exe.tar.gz"
@@ -6151,7 +6151,7 @@
       "state": "uploaded",
       "size": 3213778,
       "digest": "sha256:fc724a7890cd529c5b73d030f85e755c0ea64f24a7f4303f124bd3b8e6bf0ca7",
-      "download_count": 36,
+      "download_count": 79,
       "created_at": "2026-12-23T01:44:39Z",
       "updated_at": "2026-12-23T01:44:40Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-setup-aarch64-pc-windows-msvc.exe.zip"
@@ -6187,7 +6187,7 @@
       "state": "uploaded",
       "size": 2676262,
       "digest": "sha256:9dac433f4e8093b7b3e190dfa40918d92bc43f18fe6b90595ea7466c65f97e65",
-      "download_count": 25,
+      "download_count": 59,
       "created_at": "2026-12-23T01:44:40Z",
       "updated_at": "2026-12-23T01:44:41Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-setup-aarch64-pc-windows-msvc.exe.zst"
@@ -6223,7 +6223,7 @@
       "state": "uploaded",
       "size": 8790320,
       "digest": "sha256:21a047337c2225f5918a37814502984e69df983a3882f740da3787b9a381ca5d",
-      "download_count": 117,
+      "download_count": 453,
       "created_at": "2026-12-23T01:46:27Z",
       "updated_at": "2026-12-23T01:46:28Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-setup-x86_64-pc-windows-msvc.exe"
@@ -6259,7 +6259,7 @@
       "state": "uploaded",
       "size": 3598713,
       "digest": "sha256:d4a598f1d6757a2827ab69a662e74281b10877e5c7d8c1ad8238e0b169ca6ffe",
-      "download_count": 87,
+      "download_count": 155,
       "created_at": "2026-12-23T01:46:27Z",
       "updated_at": "2026-12-23T01:46:28Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-setup-x86_64-pc-windows-msvc.exe.tar.gz"
@@ -6295,7 +6295,7 @@
       "state": "uploaded",
       "size": 3499156,
       "digest": "sha256:b92bdca8618625fa83a24267bdfff34d9e04e5c4c68fb994266dd595f2ac32ff",
-      "download_count": 132,
+      "download_count": 205,
       "created_at": "2026-12-23T01:46:27Z",
       "updated_at": "2026-12-23T01:46:28Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-setup-x86_64-pc-windows-msvc.exe.zip"
@@ -6331,7 +6331,7 @@
       "state": "uploaded",
       "size": 2932140,
       "digest": "sha256:6a852b1c05b21beee6a124bb256cbce309fc7188aab916f71c5b98bcc38749f3",
-      "download_count": 30,
+      "download_count": 65,
       "created_at": "2026-12-23T01:46:28Z",
       "updated_at": "2026-12-23T01:46:29Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-windows-sandbox-setup-x86_64-pc-windows-msvc.exe.zst"
@@ -6367,7 +6367,7 @@
       "state": "uploaded",
       "size": 271727772,
       "digest": "sha256:a468fe4ab790e79f76de025d4fc5ed9f2c4365ab19ec9c7d757da92f4265480d",
-      "download_count": 292,
+      "download_count": 510,
       "created_at": "2026-12-23T01:45:50Z",
       "updated_at": "2026-12-23T01:45:58Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-apple-darwin.dmg"
@@ -6403,7 +6403,7 @@
       "state": "uploaded",
       "size": 131855945,
       "digest": "sha256:5254d568880ea6a8d255db68bd43d8e31e92a99e8b48514e23c5f3229a8beb9b",
-      "download_count": 560,
+      "download_count": 913,
       "created_at": "2026-12-23T01:45:55Z",
       "updated_at": "2026-12-23T01:46:08Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-apple-darwin.tar.gz"
@@ -6439,7 +6439,7 @@
       "state": "uploaded",
       "size": 96358033,
       "digest": "sha256:fe1e6f32fc3860b728a30bfa98c46df3aab43b42c72f1ce644a540d472eb94c8",
-      "download_count": 29,
+      "download_count": 63,
       "created_at": "2026-12-23T01:45:56Z",
       "updated_at": "2026-12-23T01:45:59Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-apple-darwin.zst"
@@ -6475,7 +6475,7 @@
       "state": "uploaded",
       "size": 412357936,
       "digest": "sha256:1ced3037c27ab68bd7e53e7ef5801293fea743ec7474b6318d2788c8d0bbf9a2",
-      "download_count": 3678,
+      "download_count": 5586,
       "created_at": "2026-12-23T01:46:28Z",
       "updated_at": "2026-12-23T01:46:44Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-pc-windows-msvc.exe"
@@ -6511,7 +6511,7 @@
       "state": "uploaded",
       "size": 139403122,
       "digest": "sha256:8ca51234e167abcb26fcb94dddfef4d5a6f643d5c532aef8e395b72031f6a91e",
-      "download_count": 2031,
+      "download_count": 3432,
       "created_at": "2026-12-23T01:46:28Z",
       "updated_at": "2026-12-23T01:46:35Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-pc-windows-msvc.exe.tar.gz"
@@ -6547,7 +6547,7 @@
       "state": "uploaded",
       "size": 207801519,
       "digest": "sha256:d2255d6a79415c27b146af88255f6ea66844340f9d225bc1dda47be851fcf271",
-      "download_count": 11394,
+      "download_count": 19102,
       "created_at": "2026-12-23T01:46:29Z",
       "updated_at": "2026-12-23T01:46:36Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-pc-windows-msvc.exe.zip"
@@ -6583,7 +6583,7 @@
       "state": "uploaded",
       "size": 104236142,
       "digest": "sha256:e2f5662231e4b0f829ca5beedcba3b5c015e78a26937fd903feab3cd590b7096",
-      "download_count": 186,
+      "download_count": 300,
       "created_at": "2026-12-23T01:46:29Z",
       "updated_at": "2026-12-23T01:46:48Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-pc-windows-msvc.exe.zst"
@@ -6619,7 +6619,7 @@
       "state": "uploaded",
       "size": 8509,
       "digest": "sha256:1d407e8ded0f103aec74f9582600ff07ec0a19564d6a8c88c2831772d0417330",
-      "download_count": 321,
+      "download_count": 506,
       "created_at": "2026-12-23T01:46:53Z",
       "updated_at": "2026-12-23T01:46:53Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-unknown-linux-musl.sigstore"
@@ -6655,7 +6655,7 @@
       "state": "uploaded",
       "size": 127284127,
       "digest": "sha256:5e71d014a798f154f0bf569f7b3b580b6506ddc3981fadbe8c7947c9bb8ea008",
-      "download_count": 8307,
+      "download_count": 15184,
       "created_at": "2026-12-23T01:46:53Z",
       "updated_at": "2026-12-23T01:46:58Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-unknown-linux-musl.tar.gz"
@@ -6691,7 +6691,7 @@
       "state": "uploaded",
       "size": 94462980,
       "digest": "sha256:f23628aea0d7a2f5c42e74dcd844cb3694fc950871a4eefcae456fb91889892d",
-      "download_count": 198,
+      "download_count": 327,
       "created_at": "2026-12-23T01:46:53Z",
       "updated_at": "2026-12-23T01:46:58Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/codex-x86_64-unknown-linux-musl.zst"
@@ -6727,7 +6727,7 @@
       "state": "uploaded",
       "size": 303789,
       "digest": "sha256:e5ff90a8c1114935bd1d81ef0a1276d96b50a2238da56b1e3435a6c5484fe9da",
-      "download_count": 313,
+      "download_count": 557,
       "created_at": "2026-12-23T01:45:02Z",
       "updated_at": "2026-12-23T01:45:03Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/config-schema.json"
@@ -6763,7 +6763,7 @@
       "state": "uploaded",
       "size": 71048,
       "digest": "sha256:1a0fedbf69ff4dc63d8e34d688afc8b7de67c3003ed9ea9783495fc8c08835bd",
-      "download_count": 925,
+      "download_count": 1566,
       "created_at": "2026-12-23T01:45:03Z",
       "updated_at": "2026-12-23T01:45:03Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/install.ps1"
@@ -6799,7 +6799,7 @@
       "state": "uploaded",
       "size": 45052,
       "digest": "sha256:a1b306ce2341477eb7d1394055936020e2e1e2889ef02381b2265b57b37b991d",
-      "download_count": 1578,
+      "download_count": 2571,
       "created_at": "2026-12-23T01:45:03Z",
       "updated_at": "2026-12-23T01:45:03Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/install.sh"
@@ -6835,7 +6835,7 @@
       "state": "uploaded",
       "size": 183642002,
       "digest": "sha256:9a46972f8aa87454636521336e2a23d5f1012035fd534be995c2a2e926c82e8a",
-      "download_count": 16,
+      "download_count": 25,
       "created_at": "2026-12-23T01:45:28Z",
       "updated_at": "2026-12-23T01:45:36Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/openai_codex_cli_bin-0.180.0-py3-none-macosx_10_9_x86_64.whl"
@@ -6871,7 +6871,7 @@
       "state": "uploaded",
       "size": 169622877,
       "digest": "sha256:8a07672312cd1a2c40a4f77238c6c8770af463bfcfabd32fe713512ed5be0ed6",
-      "download_count": 18,
+      "download_count": 27,
       "created_at": "2026-12-23T01:45:20Z",
       "updated_at": "2026-12-23T01:45:29Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/openai_codex_cli_bin-0.180.0-py3-none-macosx_11_0_arm64.whl"
@@ -6907,7 +6907,7 @@
       "state": "uploaded",
       "size": 184308294,
       "digest": "sha256:6ebc7de7e09467a14a0ea6191f1799864062be1e7bd2d7affba08a752c660971",
-      "download_count": 16,
+      "download_count": 21,
       "created_at": "2026-12-23T01:45:27Z",
       "updated_at": "2026-12-23T01:45:34Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/openai_codex_cli_bin-0.180.0-py3-none-manylinux_2_17_aarch64.whl"
@@ -6943,7 +6943,7 @@
       "state": "uploaded",
       "size": 182415297,
       "digest": "sha256:18b8cf470131c06674590130d6d90f21991e65ebdc04c55b70a6e184e769c11d",
-      "download_count": 19,
+      "download_count": 29,
       "created_at": "2026-12-23T01:45:29Z",
       "updated_at": "2026-12-23T01:45:38Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/openai_codex_cli_bin-0.180.0-py3-none-manylinux_2_17_x86_64.whl"
@@ -6979,7 +6979,7 @@
       "state": "uploaded",
       "size": 201058088,
       "digest": "sha256:616c8bea1a722e940fcedd0b53306fe2c11874a7bc0a2f2cfed407281616a27f",
-      "download_count": 20,
+      "download_count": 57,
       "created_at": "2026-12-23T01:45:29Z",
       "updated_at": "2026-12-23T01:45:42Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/openai_codex_cli_bin-0.180.0-py3-none-win_amd64.whl"
@@ -7015,7 +7015,7 @@
       "state": "uploaded",
       "size": 185712690,
       "digest": "sha256:ca548881caad484da12bbaf5079dee092dc206c139fc28f9904f47e013da6b1f",
-      "download_count": 13,
+      "download_count": 20,
       "created_at": "2026-12-23T01:45:23Z",
       "updated_at": "2026-12-23T01:45:30Z",
       "browser_download_url": "https://github.com/openai/codex/releases/download/rust-v0.180.0/openai_codex_cli_bin-0.180.0-py3-none-win_arm64.whl"
@@ -7026,8 +7026,8 @@
   "body": "## New Features\n\n- Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378)\n- Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947)\n- Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884)\n- Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972)\n- Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939)\n- Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987)\n\n## Bug Fixes\n\n- Fixed `/export` silently omitting messages when conversation history was only partially loaded. (#68976)\n- Reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review. (#68767)\n- Automatic context compaction now accounts for incoming prompt text before starting a turn, reducing context overflows. (#68618)\n- Fixed Enter and Backspace not working correctly in external editors on Windows. (#68642)\n- Corrected right-to-left rendering for Markdown tables and prose containing inline hex colors. (#68760, #68908)\n- Fixed Linux sandbox permission enforcement across symlinks and bind mounts, and prevented concurrent sandbox runs from removing mount points still in use. (#68890, #68907)\n\n## Documentation\n\n- Added configuration examples for applying shared OpenTelemetry resource attributes to logs, traces, and metrics. (#68881)\n- Documented how app-server clients receive progress updates for long-running MCP tasks. (#68972)\n\n## Chores\n\n- Reduced project configuration discovery overhead by reusing Git checkout lookups and checking configuration directories concurrently. (#68969, #68970)\n- Enabled rotating TUI diagnostic logs by default and included recent session logs in diagnostic reports. (#68619, #68620)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.179.0...rust-v0.180.0\n\n- #68367 Extract JSON equivalence checking into `codex-utils-json-equality` @shaqayeq-openai\n- #68370 Add `--effort` to `codex exec` and `codex review` @bc-openai\n- #68372 Support MCP tool calls that return tasks @callie-openai\n- #68374 Add `--verbosity` to local `codex exec` and `codex review` @bc-openai\n- #68378 Add `--reasoning-summary` to local `exec` and `review` @bc-openai\n- #68384 Review HTTPS requests individually on intercepted CONNECT tunnels @viyatb-oai\n- #68387 Honor saved Daybreak preferences when model metadata is incomplete @sayan-oai\n- #68391 Split image detail budget and Top Chats tests into named cases @dylan-hurd-oai\n- #68392 Add opt-in support for mixed output from direct MCP tool calls @shaqayeq-openai\n- #68393 Use structured warnings for analytics delivery failures and queue drops @anorth-oai\n- #68396 Count image edit calls by reference source @verma-oai\n- #68399 Honor saved Daybreak choices for goal turns after an account switch @sayan-oai\n- #68404 Separate host permissions from feature release stages @celia-oai\n- #68422 Enforce host feature policy in managed settings and feature lists @celia-oai\n- #68425 Fix background terminal checks for `/cd` and managed worktree creation @etraut-openai\n- #68431 Enforce host feature policy before merging config layers @celia-oai\n- #68436 Respect feature policy in the CLI and in-process app server @celia-oai\n- #68439 Avoid sharing violations during Windows sandbox profile ACL updates @zm-oai\n- #68448 Gate Windows sandbox profile listing on read access @zm-oai\n- #68460 Let `config/read` clients opt out of origin metadata @btraut-openai\n- #68467 Add name filtering and compact responses to `experimentalFeature/list` @btraut-openai\n- #68499 Attribute local image and audio wrappers to the harness @jif-oai\n- #68501 Wake the root agent for hosted replies deferred during a final answer @jif-oai\n- #68505 Run TUI `startup_idle_escape` tests in isolation under nextest @jif-oai\n- #68507 Upgrade SQLx to 0.9.1 and drop the Git patches @zm-oai\n- #68510 Attribute local image and audio preparation errors to the harness @jif-oai\n- #68515 Generate Seatbelt rules and path bindings together @ioanbudea-OAI\n- #68521 Distinguish built-in review prompts from custom instructions @jif-oai\n- #68553 Use the turn context for resolved config analytics @jif-oai\n- #68557 Release initial turn input before model sampling @jif-oai\n- #68559 Borrow response items when building tool calls @jif-oai\n- #68566 Open file previews from either chat in the split TUI @fcoury-oai\n- #68567 Scrub terminal resume tokens in place on Linux @fcoury-oai\n- #68585 Avoid unnecessary conversation history reads in image generation @jif-oai\n- #68594 Track sampling steps and their direct dependencies for inference replay @jif-oai\n- #68595 Prepare Linux sandbox launches for credential file masking @viyatb-oai\n- #68597 Prevent premature process ID reuse in unified exec @jif-oai\n- #68616 Clarify that Codex Recap uses sessions saved on this device @etraut-openai\n- #68618 Account for pending user text in pre-turn auto-compaction @jif-oai\n- #68619 Write rotating diagnostic logs for each TUI launch by default @etraut-openai\n- #68620 Attach recent TUI session logs to diagnostic reports @etraut-openai\n- #68621 Add reusable SQLite storage for embedded app servers @etraut-openai\n- #68629 Let the embedded app server own SQLite startup and recovery @etraut-openai\n- #68630 Remove the redundant `Sandboxable` trait from tool runtimes @ioanbudea-OAI\n- #68635 Apply Daybreak program propagation to resumed threads @sayan-oai\n- #68636 Recheck host policy for each MITM request after `CONNECT` @viyatb-oai\n- #68637 Treat `workload_grants` as a single managed requirement @nicksteele-oai\n- #68641 Use bundled settings for models omitted from the OpenAI catalog @sayan-oai\n- #68642 Fix Enter and Backspace in external editors on Windows @etraut-openai\n- #68643 Scope resume picker directory filters to the owning backend @etraut-openai\n- #68646 Preserve the Daybreak choice for each queued message @eagle-oai\n- #68649 Preload Cloud tasks across the filtered Command Center list @bc-openai\n- #68650 Require JSON objects for workload identity token exchange responses @nicksteele-oai\n- #68651 Preserve TUI message text when terminals render `•` as two columns @etraut-openai\n- #68654 Use bundled defaults for unknown ChatGPT models @sayan-oai\n- #68655 Use “press” instead of “type” in the `Esc Esc` tooltip @bc-openai\n- #68656 Enable Statsig gates by default in builds with a bundled client key @iceweasel-oai\n- #68658 Bump `mxc-sdk` from 1.1.0 to 1.2.0 @iceweasel-oai\n- #68659 Show elapsed time in the TUI hook status after five seconds @zm-oai\n- #68662 Avoid redundant reasoning effort updates in forked agents @rhan-oai\n- #68663 Keep async question text literal when resolving mentions @imac-oai\n- #68664 Report Windows MXC launch failures with distinct exit codes @iceweasel-oai\n- #68665 Enable `incremental_exec_tools` by default @akira-oai\n- #68666 Add a one-shot broker exchange for workload identity grants @nicksteele-oai\n- #68671 Add `env://` URIs for files in registered environments @zm-oai\n- #68674 Add a deduplicating SQLite store for rollout images @dkovalenko-oai\n- #68676 Fix Show in Finder for macOS TUI sidebar previews @fcoury-oai\n- #68677 Report where and why secure Codex credential saves fail @celia-oai\n- #68680 Honor credential file masking in Linux sandbox profiles @viyatb-oai\n- #68684 Include slow and failed hook timings in logs for the reported thread @zm-oai\n- #68685 Support storing paginated rollout images by content hash @dkovalenko-oai\n- #68687 Preserve native filenames when joining paths in `PathUri` @zm-oai\n- #68690 Prefer `--effort` in the TypeScript SDK when the CLI supports it @bc-openai\n- #68691 Add a mailbox interface for persistent Guardian shadow reviews @felixxia-oai\n- #68692 Share one Guardian v3 thread across persistent shadow reviews @felixxia-oai\n- #68693 Queue subscribed posts for persistent Guardian reviewers @felixxia-oai\n- #68695 Support persistent Guardian v3 shadow reviews @felixxia-oai\n- #68696 Add `--forced-login-method` to `codex app-server` @bc-openai\n- #68698 Keep the persistent goal timer aligned when paging in the TUI @etraut-openai\n- #68699 Support sharing model requests and responses with CLI bug reports @thorvald-oai\n- #68701 Align partial TUI transcripts above the composer @bc-openai\n- #68702 Hide redundant `skills.read` handles in the host skill catalog @adaley-openai\n- #68704 Add opt-in image blob storage for local rollouts @dkovalenko-oai\n- #68714 Use `incremental_tools` for regular GCP Responses @akira-oai\n- #68719 Distinguish delegations and automation prompts from tool results @charliemarsh-oai\n- #68727 Skip rendering top-level instructions for incremental tool windows @dkovalenko-oai\n- #68728 Cache top-level tool declarations and hashes within a turn @dkovalenko-oai\n- #68734 Format GPT model names consistently across the TUI @etraut-openai\n- #68748 Skip Bash highlighting for TUI commands with long tokens @etraut-openai\n- #68750 Remove the opt-in TUI session recorder @etraut-openai\n- #68751 Dismiss resolved subagent app sign-in prompts in the TUI @etraut-openai\n- #68753 Show numeric bounds in Code Mode tool input signatures @bz-openai\n- #68760 Render right-to-left prose with inline hex colors in the TUI @etraut-openai\n- #68763 Cache Cloud skills per connection in the TUI @bc-openai\n- #68767 Reconcile queued input when reopening a disconnected Cloud thread @bc-openai\n- #68771 Preserve text elements on blank legacy user messages @btraut-openai\n- #68802 Keep delegated executor bindings distinct across reselection @jif-oai\n- #68805 Extract parsing and validation helpers for injected response items @vivi\n- #68810 Share the Guardian shadow test's tracing registry with SQLite workers @jif-oai\n- #68815 Ignore user ripgrep settings during thread search @jif-oai\n- #68816 Move bounded rollout scans for turn metadata to the blocking worker @jif-oai\n- #68822 Filter memory search windows in linear time @jif-oai\n- #68825 Skip sandbox denial checks for successful exec-server processes @jif-oai\n- #68826 Scan message history metadata in a single blocking task @jif-oai\n- #68845 Capture the file environment for each agent message @charliemarsh-oai\n- #68854 Scope Guardian scoring to the model selection that issued each tool call @charliemarsh-oai\n- #68855 Use the issuing model’s settings for Node REPL reviews @charliemarsh-oai\n- #68856 Allow model switches when Guardian classifier instructions differ @charliemarsh-oai\n- #68858 Preserve the inherited executor when a child overrides its workspace @jif-oai\n- #68872 Show scheduled task instructions in thread previews and the TUI @charliemarsh-oai\n- #68880 Record granular approval settings in turn analytics @ioanbudea-OAI\n- #68881 Support custom OTLP resource attributes in Codex config @henzelmann-oai\n- #68884 Default to auto review for eligible workspace-write sessions @jif-oai\n- #68886 Fix the TUI interruption notice when the last steer is acknowledged @jif-oai\n- #68887 Prevent late agent messages from waking a session during shutdown @jif-oai\n- #68890 Keep shared Linux sandbox mount points alive across concurrent runs @viyatb-oai\n- #68905 Keep Codex Recap captions visible and loading responsive on slow terminals @etraut-openai\n- #68906 Preserve empty annotations when replaying Bedrock Mantle commentary @akira-oai\n- #68907 Preserve Linux sandbox denials across bind mounts and symlink aliases @viyatb-oai\n- #68908 Render right-to-left Markdown tables in the TUI @etraut-openai\n- #68914 Add `--service-tier` to `codex exec` for new local conversations @bc-openai\n- #68916 Show dismissible gateway organization announcements in the TUI @xli-oai\n- #68921 Build `ApplyAnswer` messages in the WebRTC session handle @jiahao-oai\n- #68923 Route MCP widget resource reads to the account that opened the widget @victor-openai\n- #68926 Check macOS biometrics before reporting a missing credential @chatgpt-codex-connector[bot]\n- #68927 Keep only the latest tool call label in TUI transcript groups @bc-openai\n- #68931 Let hosts block app actions that require user review per thread @rhan-oai\n- #68932 Keep Windows microphone capture working when the endpoint clock stalls @bc-openai\n- #68933 Add credential masking for interleaved process output @viyatb-oai\n- #68935 Add `--approvals-reviewer` to local `codex exec` commands @bc-openai\n- #68939 Allow session switches and settings menus during active TUI turns @bc-openai\n- #68943 Omit cloud and executor skill paths in read-by-name catalogs @adaley-openai\n- #68944 Add `--web-search` to local `codex exec` commands @bc-openai\n- #68947 Let `codex exec` control memory reads per invocation @bc-openai\n- #68950 Always show plan history for consumer accounts in `/analytics` @fcoury-oai\n- #68953 Refactor realtime call setup in the TUI and app server @jiahao-oai\n- #68959 Record explicit Windows MXC opt-outs in turn analytics @iceweasel-oai\n- #68960 Combine MDM and server provider allowlists for MDM-enrolled gateways @arnavpatidar-OAI\n- #68961 Share the tool-start history snapshot with MCP metadata contributors @pakrym-oai\n- #68967 Show remaining cost units in persistent turn reminders @jif-oai\n- #68969 Reuse Git checkout discovery for project trust @zm-oai\n- #68970 Check for `.codex` directories concurrently during project discovery @zm-oai\n- #68972 Show live progress for MCP tool calls backed by tasks @callie-openai\n- #68974 Disable Statsig gates in the packaged executor startup smoke test @charliemarsh-oai\n- #68975 Centralize Windows sandbox filesystem override resolution @ioanbudea-OAI\n- #68976 Prevent TUI transcript exports from silently omitting messages @bc-openai\n- #68979 Use the first request as the reasoning effort baseline for new threads @rhan-oai\n- #68980 Scope shared cost budgets to the root turn for native V2 workers @jif-oai\n- #68986 Extend TUI transcript file links beyond Rex @fcoury-oai\n- #68987 Route local TUI transcript file links by file type @fcoury-oai\n- #68988 Hide `--worktree` from help for commands that reject it @etraut-openai\n- #68989 Show a steady block cursor in Vim Normal mode in the TUI composer @bc-openai\n- #68992 Retire cloud client connections on invalid gRPC status @bc-openai\n- #68993 Unify turn input recording and centralize task execution in the worker @jif-oai\n- #68998 Allow the app server to save generated images in the workspace @aramesh117-oai\n- #68999 Retry cloud reads and initial `Attach` setup on malformed gRPC status @bc-openai\n- #69001 Deduplicate bundled and hosted `review-agent` skills @willwang-openai\n- #69005 Make `/usage` follow the active account and provider in the TUI @abhinav-oai\n- #69008 Stage remote plugin bundles and receipts together before activation @TAFOYA-OAI\n- #69012 Report when `fs/createUniqueDirectory` fails before claiming a name @charliemarsh-oai\n- #69017 Gate history notes on each step’s captured configuration @won-openai\n- #69018 Let models opt in to history and notes tools in Code Mode @won-openai\n- #69025 Log malformed Cloud gRPC statuses without exposing raw values @bc-openai\n- #69026 Refresh expired or rejected executor rendezvous URLs on reconnect @richardopenai\n- #69031 Add two-phase reconciliation for cached remote plugins @TAFOYA-OAI\n- #69032 Support `harness_v1` for hosted history and notes @jif-oai\n\n\n",
   "reactions": {
     "url": "https://api.github.com/repos/openai/codex/releases/493867928/reactions",
-    "total_count": 10,
-    "+1": 4,
+    "total_count": 14,
+    "+1": 8,
     "-1": 0,
     "laugh": 2,
     "hooray": 1,
