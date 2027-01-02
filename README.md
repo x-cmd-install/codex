@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 140,902 · **Forks**: 22,339 · **Open issues**: 48,461 · **Contributors**: 799
+- **Stars**: 141,034 · **Forks**: 22,359 · **Open issues**: 48,588 · **Contributors**: 799
 
 ## Totals (cumulative)
 
-- **Releases**: 1502 · **Merged PRs**: 15969 · **Open PRs**: 158 · **Closed issues**: 16689 · **Open issues**: 31772 · **Commits**: 15842
+- **Releases**: 1502 · **Merged PRs**: 15969 · **Open PRs**: 158 · **Closed issues**: 16695 · **Open issues**: 31893 · **Commits**: 15842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 100 | 1273 | 1 | 394 | 4584 | 1187 |
-| last60d | 2026-11-02 | 100 | 2829 | 1 | 1076 | 8494 | 2745 |
-| 90d | 2026-10-03 | 100 | 4021 | 1 | 2077 | 14375 | 3888 |
-| last180d | 2026-07-05 | 100 | 7891 | 28 | 5748 | 25671 | 7623 |
-| 360d | 2026-01-06 | 100 | 13260 | 155 | 12890 | 31607 | 13318 |
-| last720d | 2025-01-11 | 100 | 15963 | 158 | 16689 | 31772 | 15842 |
+| 30d | 2026-12-03 | 100 | 1200 | 1 | 379 | 4567 | 1187 |
+| last60d | 2026-11-03 | 100 | 2761 | 1 | 1051 | 8475 | 2745 |
+| 90d | 2026-10-04 | 100 | 4005 | 1 | 2044 | 14323 | 3888 |
+| last180d | 2026-07-06 | 100 | 7863 | 24 | 5730 | 25748 | 7623 |
+| 360d | 2026-01-07 | 100 | 13228 | 155 | 12867 | 31727 | 13318 |
+| last720d | 2025-01-12 | 100 | 15963 | 158 | 16695 | 31893 | 15842 |
 
 ## Release assets
 
@@ -272,4 +272,4 @@ Install metadata for codex lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:35:24Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:10:59Z._
